@@ -1,9 +1,9 @@
 <template>
   <div class="project-layout flex flex-col justify-center lg:col-span-2 sm:py-9 sm:px-10 p-2 items-center">
-    <div class="container w-full">
+    <div class="container">
       <!-- Single layout -->
       <figure v-if="layout === 'Single'" class="w-full drop-shadow-xl justify-center">
-        <img :src="media[0]" alt="Media" class="mx-auto" />
+        <img :src="media[0]" alt="Media" />
       </figure>
 
       <!-- List layout -->
@@ -26,16 +26,7 @@
 
       <!-- Square layout -->
       <div v-else-if="layout === 'Square'" class="w-full">
-        <iframe
-          v-if="figmaEmbed"
-          class="w-full hidden lg:block"
-          title="Maquette figma"
-          width="800"
-          height="450"
-          :src="figmaEmbed"
-          allowfullscreen
-        ></iframe>
-        <figure class="aspect-square overflow-hidden justify-center lg:hidden">
+        <figure class="aspect-square overflow-hidden justify-center">
           <img :src="media[0]" alt="Media" class="object-cover" />
         </figure>
       </div>
@@ -47,6 +38,5 @@
 defineProps<{
   layout: string
   media: string[]
-  figmaEmbed?: string
 }>()
 </script>

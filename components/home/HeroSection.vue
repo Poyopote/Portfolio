@@ -5,12 +5,13 @@
   >
     <HomeWaveAnimation />
     <div class="logo-container z-10 flex flex-col items-center justify-end gap-3 md:h-96">
-      <ClientOnly>
-        <Vue3Lottie
-          class="logo inline-block w-60 md:w-[300px] p-4"
-          :animation-data="LogoAnimation"
-        />
-      </ClientOnly>
+      <span>
+        <span class="logo inline-block overflow-hidden w-60 md:w-[300px] p-4">
+          <ClientOnly>
+            <Vue3Lottie :animation-data="LogoAnimation" />
+          </ClientOnly>
+        </span>
+      </span>
       <HomeTypewriterEffect />
     </div>
     <div class="flex z-10 w-full justify-center gap-2 my-3">

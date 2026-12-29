@@ -19,8 +19,6 @@ function tick() {
     text.value = currentTitle.substring(0, text.value.length + 1)
     if (text.value === currentTitle) {
       isDeleting.value = true
-      timer = setTimeout(tick, 4500)
-      return
     }
   } else {
     text.value = currentTitle.substring(0, text.value.length - 1)

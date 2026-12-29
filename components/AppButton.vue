@@ -6,7 +6,7 @@
     rel="noreferrer"
   >
     <span class="pulse"></span>
-    <span class="flex items-center">
+    <span class="flex">
       <slot />
     </span>
   </a>

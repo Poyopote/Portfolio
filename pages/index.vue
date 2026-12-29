@@ -1,9 +1,11 @@
 <template>
   <div>
     <HomeHeroSection />
-    <AboutSection />
-    <ProjectsSection />
-    <SkillsSection />
+    <main>
+      <AboutSection />
+      <ProjectsSection />
+      <SkillsSection />
+    </main>
     <AppFooter />
     <BackToTopButton />
   </div>

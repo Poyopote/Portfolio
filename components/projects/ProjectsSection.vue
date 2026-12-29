@@ -12,7 +12,6 @@
         <ProjectsProjectLayout
           :layout="activeProject.layout"
           :media="activeProject.media"
-          :figma-embed="activeProject.figmaEmbed"
         />
       </div>
     </article>

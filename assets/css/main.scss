@@ -2,8 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@400;700&family=Kalam:wght@400;700&family=Ubuntu:wght@400;700&display=swap');
-
 body {
   font-family: 'Ubuntu', sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -84,8 +82,7 @@ p {
   text-align: center;
   padding: 15px 10px;
   color: $customWhite;
-  display: inline-flex;
-  align-items: center;
+  display: inline-block;
   text-decoration: none;
   background-color: $customBlack;
   border-radius: $radius-20;
@@ -146,10 +143,6 @@ p {
 }
 
 footer { background-color: $customLightGray; }
-
-// Section themes
-.in-the-light { background-color: $customWhiteBlue; }
-.in-the-dark { background-color: $primary; }
 
 // Wave animation
 .waves-container {
@@ -278,8 +271,6 @@ footer { background-color: $customLightGray; }
     font-family: 'Ubuntu';
     font-size: 24px;
     color: $customWhite;
-    position: relative;
-    cursor: pointer;
 
     &.active {
       color: $primary;
@@ -378,7 +369,7 @@ footer { background-color: $customLightGray; }
         background: #ffc53d;
         color: #000815;
         border: 1px solid #ffc53d;
-        &:hover { background-color: #ffd06f; border-color: #ffd06f; }
+        &:hover { background-color: #fbcf7e; border-color: #fbcf7e; }
       }
       &.reedifica {
         border: 1px solid #edf0ea;

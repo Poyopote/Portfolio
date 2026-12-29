@@ -27,13 +27,12 @@
         <li
           v-for="skill in skills"
           :key="skill.id"
-          class="px-5 p-10 flex flex-col items-center gap-4 text-center md:border-r hover:bg-slate-50"
+          class="px-5 min-w-[45.5%] lg:min-w-[22.5%] p-10 flex flex-col items-center text-center md:border-r hover:bg-slate-50 cursor-pointer"
         >
           <div :class="['p-5 rounded-full hover:shadow-lg shadow-2xl duration-700', skill.shadow]">
-            <i v-if="skill.devi" :class="`${skill.devi} colored text-6xl h-auto`"></i>
-            <img v-else-if="skill.source" :src="skill.source" alt="" loading="lazy" class="min-w-[60px] w-[60px] h-auto" />
+            <i v-if="skill.devi" role="img" :aria-label="skill.name" :title="skill.name" :class="`${skill.devi} colored text-6xl h-auto`"></i>
+            <img v-else-if="skill.source" :src="skill.source" :alt="`logo ${skill.name}`" :title="skill.name" loading="lazy" class="min-w-[60px] w-[60px] h-auto" />
           </div>
-          <span class="text-sm font-bold">{{ skill.name }}</span>
         </li>
       </ul>
     </div>
@@ -44,5 +43,5 @@
 import { CogIcon } from '@heroicons/vue/24/solid'
 import skillsData from '~/data/skills'
 
-const skills = [...skillsData].sort((a, b) => a.name.localeCompare(b.name, 'fr'))
+const skills = [...skillsData].sort((a, b) => a.name.localeCompare(b.name))
 </script>
