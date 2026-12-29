@@ -24,5 +24,14 @@
     "@nuxtjs/tailwindcss": "^6.12.1",
     "autoprefixer": "^10.4.20",
     "sass": "^1.77.6"
+  },
+  "overrides": {
+    "tar": "^8.0.2",
+    "domutils": "^4.0.3",
+    "css-what": "^8.0.1",
+    "css-select": "^7.0.0",
+    "readdir-glob": {
+      "minimatch": "^11.0.30"
+    }
   }
 }
