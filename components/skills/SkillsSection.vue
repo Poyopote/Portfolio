@@ -31,7 +31,7 @@
         >
           <div :class="['p-5 rounded-full hover:shadow-lg shadow-2xl duration-700', skill.shadow]">
             <i v-if="skill.devi" role="img" :aria-label="skill.name" :title="skill.name" :class="`${skill.devi} colored text-6xl h-auto`"></i>
-            <img v-else-if="skill.source" :src="skill.source" :alt="`logo ${skill.name}`" :title="skill.name" loading="lazy" class="min-w-[60px] w-[60px] h-auto" />
+            <img v-else-if="skill.source" :src="publicUrl(skill.source)" :alt="`logo ${skill.name}`" :title="skill.name" loading="lazy" class="min-w-[60px] w-[60px] h-auto" />
           </div>
         </li>
       </ul>
@@ -42,6 +42,8 @@
 <script setup lang="ts">
 import { CogIcon } from '@heroicons/vue/24/solid'
 import skillsData from '~/data/skills'
+
+const publicUrl = usePublicUrl()
 
 const skills = [...skillsData].sort((a, b) => a.name.localeCompare(b.name))
 </script>

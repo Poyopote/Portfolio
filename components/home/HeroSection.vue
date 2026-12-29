@@ -15,7 +15,7 @@
       <HomeTypewriterEffect />
     </div>
     <div class="flex z-10 w-full justify-center gap-2 my-3">
-      <AppButton color="primary" href="/doc/CV_Steven_Ladour.pdf">
+      <AppButton color="primary" :href="publicUrl('/doc/CV_Steven_Ladour.pdf')">
         <DocumentTextIcon class="h-6 w-6" />&nbsp;Mon CV
       </AppButton>
       <AppButton color="secondary" href="https://www.linkedin.com/in/steven-ladour">
@@ -30,6 +30,8 @@
 import { DocumentTextIcon } from '@heroicons/vue/24/solid'
 import { Vue3Lottie } from 'vue3-lottie'
 import LogoAnimation from '~/public/animation/slfolio.json'
+
+const publicUrl = usePublicUrl()
 </script>
 
 <style lang="scss">

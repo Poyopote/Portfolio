@@ -6,6 +6,7 @@
 const titles = ['UI Designer', 'Web Designer', 'Développeur Front-end', 'Intégrateur Web']
 const typingSpeed = 50
 const deletingSpeed = 50
+const delayBetweenTitles = 4500
 
 const text = ref('')
 const index = ref(0)
@@ -19,6 +20,8 @@ function tick() {
     text.value = currentTitle.substring(0, text.value.length + 1)
     if (text.value === currentTitle) {
       isDeleting.value = true
+      timer = setTimeout(tick, delayBetweenTitles)
+      return
     }
   } else {
     text.value = currentTitle.substring(0, text.value.length - 1)

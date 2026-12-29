@@ -1,9 +1,13 @@
+// Le site est publié sous https://poyopote.github.io/Portfolio/
+const baseURL = process.env.NUXT_APP_BASE_URL || '/Portfolio/'
+
 export default defineNuxtConfig({
   compatibilityDate: '2024-11-01',
   devtools: { enabled: true },
   modules: ['@nuxtjs/tailwindcss'],
   css: ['typeface-heebo', 'typeface-kalam', 'typeface-ubuntu', '~/assets/css/main.scss'],
   app: {
+    baseURL,
     head: {
       title: 'Portfolio - Steven Ladour',
       htmlAttrs: { lang: 'fr' },
@@ -19,8 +23,8 @@ export default defineNuxtConfig({
         { property: 'og:site_name', content: 'Portfolio - Steven Ladour' }
       ],
       link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
-        { rel: 'apple-touch-icon', href: '/logo192.png' },
+        { rel: 'icon', type: 'image/x-icon', href: `${baseURL}favicon.ico` },
+        { rel: 'apple-touch-icon', href: `${baseURL}logo192.png` },
         { rel: 'stylesheet', href: 'https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css' }
       ]
     }

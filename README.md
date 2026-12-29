@@ -1,10 +1,59 @@
 # Mon Portfolio
 
-Un portfolio développé avec React, utilisant Tailwind CSS pour le style, SCSS pour les feuilles de style avancées, et Lottie pour des animations impressionnantes. Le projet a commencé comme un devoir scolaire, évoluant d'une version statique en HTML/CSS à une application React dynamique.
+Portfolio de Steven LADOUR, développé avec **Nuxt 3** et **Vue 3**.
+
+**Voir le site : [poyopote.github.io/Portfolio](https://poyopote.github.io/Portfolio/)**
 
 ## Aperçu
-Mon portfolio est une vitrine de mes compétences et réalisations, né d'un projet scolaire. La version actuelle est une application React qui intègre Tailwind CSS pour une mise en page élégante et SCSS pour des styles plus avancés. J'ai également exploré l'utilisation de Lottie pour ajouter des animations attrayantes.
 
-## Fonctionnalités
-- Construit avec React, Heroicons, Tailwind CSS et SCSS.
-- Intègre des animations Lottie pour une expérience utilisateur dynamique.
+Ce portfolio présente mes compétences et mes réalisations. Né d'un devoir scolaire en HTML/CSS, il est ensuite passé à React, puis à Nuxt.
+
+## Technologies
+
+- **Nuxt 3, Vue 3 et TypeScript** pour l'application, générée en site statique
+- **Tailwind CSS et SCSS** pour les styles
+- **Lottie** pour l'animation du logo
+- **Heroicons et Devicon** pour les icônes
+
+## Lancer le projet
+
+Il faut Node.js 22 et npm.
+
+```bash
+npm ci
+```
+
+```bash
+npm run dev
+```
+
+Le site s'ouvre sur <http://localhost:3000/Portfolio/>. Pour un autre port : `npm run dev -- --port 3001`.
+
+## Commandes
+
+| Commande | Rôle |
+|---|---|
+| `npm run dev` | Lance le serveur de développement |
+| `npm run generate` | Génère le site statique dans `.output/public` |
+| `npm run check` | Vérifie les sections et les fichiers du site généré |
+| `npm run preview` | Affiche le site généré |
+
+## Organisation
+
+| Dossier | Contenu |
+|---|---|
+| `pages/` | La page du site |
+| `components/` | Les sections et les composants |
+| `data/` | Les textes des projets et la liste des compétences |
+| `assets/css/` | Les styles SCSS |
+| `public/` | Les images, le CV et les animations |
+
+Pour ajouter un projet ou une compétence, modifiez `data/projects.ts` ou `data/skills.ts`.
+
+## Publication
+
+GitHub Actions construit et vérifie le site à chaque pull request. Chaque envoi sur `react-update` le publie ensuite sur GitHub Pages.
+
+- Dans **Settings > Pages**, la source doit être **GitHub Actions**.
+- Pour publier à la main, lancez le workflow **Build and deploy** depuis l'onglet Actions. C'est nécessaire après une fusion automatique de Dependabot, qui ne déclenche pas la publication.
+- Le site est servi sous `/Portfolio/`. La variable `NUXT_APP_BASE_URL` permet de changer cette adresse.
