@@ -1,6 +1,6 @@
 # Mon Portfolio
 
-Portfolio de Steven LADOUR, développé avec **Nuxt 3** et **Vue 3**.
+Portfolio de Steven LADOUR, développé avec **Nuxt 4** et **Vue 3**.
 
 **Voir le site : [poyopote.github.io/Portfolio](https://poyopote.github.io/Portfolio/)**
 
@@ -10,14 +10,14 @@ Ce portfolio présente mes compétences et mes réalisations. Né d'un devoir sc
 
 ## Technologies
 
-- **Nuxt 3, Vue 3 et TypeScript** pour l'application, générée en site statique
+- **Nuxt 4, Vue 3 et TypeScript** pour l'application, générée en site statique
 - **Tailwind CSS et SCSS** pour les styles
 - **Lottie** pour l'animation du logo
 - **Heroicons et Devicon** pour les icônes
 
 ## Lancer le projet
 
-Il faut Node.js 22 et npm.
+Il faut npm et Node.js 22.22.3 ou plus récent (branche 22), ou Node.js 24.15 ou plus récent.
 
 ```bash
 npm ci
